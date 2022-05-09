@@ -1,9 +1,3 @@
-# Backend: MongoDB, Express, Node
-
-
-# Frontend: React/Node.js
-
-
 
 # Live Videochat: Peer.js, Socket.io
 
