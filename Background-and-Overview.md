@@ -1,0 +1,3 @@
+InDevView is an application that allows users to practice for technical interviews with other users. By requesting another user to join their room, users can view each other via live video cameras and practice their whiteboarding/coding skills with the built in code editor. During the session, the interviewer will be able to write down notes for feedback and at the end of the session, send them to the interviewee.
+
+InDevView is built with the MERN stack, a combination of MongoDB, Express, React, and Node.
