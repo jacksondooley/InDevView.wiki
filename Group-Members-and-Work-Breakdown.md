@@ -1,8 +1,8 @@
 # Group Members
 
-* Jackson Dooley: Team Lead
-* Will Corona: Backend Lead
-* Spencer Lee: Frontend Lead
+* [Jackson Dooley](https://github.com/jacksondooley): Team Lead
+* [Will Corona](https://github.com/wcorona269): Backend Lead
+* [Spencer Lee](https://github.com/Spencer-JLee): Frontend Lead
 
 ## Day 1
 * Backend Lead/Team Lead: Setup database with MongoDB 
