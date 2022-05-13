@@ -1,6 +1,6 @@
 # Welcome to the InDevView wiki!
 
-Placeholder Link
+[InDevView](http://indevview.herokuapp.com/#/)
 
 # Design Docs
 
